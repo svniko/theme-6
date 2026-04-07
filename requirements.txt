@@ -1,0 +1,6 @@
+langchain==1.2.15
+langchain_core==1.2.26
+langchain_groq==1.1.2
+langchain_mistralai==1.1.2
+python-dotenv==1.2.2
+
